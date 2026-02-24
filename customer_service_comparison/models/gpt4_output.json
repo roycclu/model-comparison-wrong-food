@@ -1,0 +1,9 @@
+{
+  "model": "gpt-4",
+  "responses": [
+    "Dear Customer,\n\nI'm truly sorry to hear about the mixup with your order. I understand how upsetting it must be to not get what you expected. I appreciate you reaching out to us to correct this issue.\n\nI'll ensure to report this to the restaurant immediately and rectify the error. In the meantime, let's resolve this for you. As a one-time courtesy, I'll process a refund for the incorrect item you've received and if you'd be willing to give us another chance, I'd be more than happy to place the correct order for you right away.\n\nThank you for your understanding and I hope I was able to help resolve any frustration this may have caused.\n\nBest Regards,\n[Your Name]",
+    "I'm really sorry to hear about your experience. It's incredibly important for us at UberEats that our users receive the correct orders, especially in relation to allergies. Your health and safety is our top priority. You can surely get a refund for this.  I will process it for you right away and it should reflect in your account within 7 business days. Again, I sincerely apologize for this inconvenience, and I appreciate your understanding while we work this out for you.",
+    "I completely understand your concern and I assure you that your refund has been initiated. Usually, it will take about 3-5 business days for the refund to reflect on your account. However, it can vary slightly based on your bank's processing times. So, I'd recommend checking with them for accurate information. Meanwhile, you can make a new food order and enjoy your meal. Thank you for your patience and cooperation.",
+    "You're welcome! If you have any other questions or require further assistance, please don't hesitate to ask. Enjoy your meal and have a great day!"
+  ]
+}

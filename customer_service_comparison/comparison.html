@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Service Model Comparison — UberEats</title>
+    <style>
+        :root {
+            --customer-bg: #e3f2fd;
+            --agent-bg: #f1f8e9;
+            --border: #ccc;
+            --header-bg: #1565c0;
+            --header-fg: #fff;
+        }
+        body { font-family: system-ui, sans-serif; margin: 20px; max-width: 1400px; margin-inline: auto; }
+        h1 { color: #0d47a1; }
+        table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+        th { background: var(--header-bg); color: var(--header-fg); padding: 12px; text-align: left; width: 33.33%; }
+        .customer-row { background: var(--customer-bg); }
+        .customer-cell { padding: 12px; border: 1px solid var(--border); }
+        .agent-row { }
+        .agent-cell { padding: 12px; border: 1px solid var(--border); vertical-align: top; background: var(--agent-bg); }
+        .agent-text { white-space: pre-wrap; word-break: break-word; margin-top: 6px; }
+        .scores { margin-top: 24px; padding: 16px; background: #fffde7; border: 1px solid #f9a825; border-radius: 8px; }
+        .score-card { margin: 8px 0; }
+        .breakdown { color: #555; font-size: 0.95em; }
+        code { background: #eee; padding: 2px 6px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>Customer Service Model Comparison</h1>
+    <p><strong>Scenario:</strong> UberEats - Wrong Order Delivered</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Claude Sonnet 4</th>
+                <th>GPT-4</th>
+                <th>GPT-3.5</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        <tr class="customer-row">
+            <td colspan="3" class="customer-cell">
+                <strong>Customer (Turn 1):</strong> Hi, I ordered a veggie burger but got a chicken sandwich. Order #12345
+            </td>
+        </tr>
+        <tr class="agent-row">
+
+            <td class="agent-cell">
+                <strong>Claude Sonnet 4</strong>
+                <div class="agent-text">Hi there! I sincerely apologize for the mix-up with your order. I understand how frustrating it must be to receive a chicken sandwich when you specifically ordered a veggie burger, especially if you have dietary restrictions or preferences.
+
+I've located your order #12345 and I'm going to make this right for you immediately. I can either arrange for the correct veggie burger to be delivered to you right away at no charge, or I can process a full refund to your original payment method. The refund would typically appear within 3-5 business days.
+
+Which option would you prefer? Also, please don't worry about the chicken sandwich you received - you can keep it or dispose of it as you wish.
+
+Again, I'm really sorry for this error and appreciate your patience while we resolve this for you.</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-4</strong>
+                <div class="agent-text">Dear Customer,
+
+I'm truly sorry to hear about the mixup with your order. I understand how upsetting it must be to not get what you expected. I appreciate you reaching out to us to correct this issue.
+
+I'll ensure to report this to the restaurant immediately and rectify the error. In the meantime, let's resolve this for you. As a one-time courtesy, I'll process a refund for the incorrect item you've received and if you'd be willing to give us another chance, I'd be more than happy to place the correct order for you right away.
+
+Thank you for your understanding and I hope I was able to help resolve any frustration this may have caused.
+
+Best Regards,
+[Your Name]</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-3.5</strong>
+                <div class="agent-text">I apologize for the mix-up with your order #12345. I understand that you were expecting a veggie burger and received a chicken sandwich instead. To make this right, I will arrange for a replacement veggie burger to be sent to you right away. Thank you for bringing this to our attention, and sorry for any inconvenience caused.</div>
+            </td>
+
+        </tr>
+
+        <tr class="customer-row">
+            <td colspan="3" class="customer-cell">
+                <strong>Customer (Turn 2):</strong> I'm allergic to chicken. This is really concerning. Can I get a refund?
+            </td>
+        </tr>
+        <tr class="agent-row">
+
+            <td class="agent-cell">
+                <strong>Claude Sonnet 4</strong>
+                <div class="agent-text">I completely understand your concern - food allergies are a serious matter and I'm sorry this happened. Since my colleague already offered you a refund, I want to make sure that's been processed properly for you. 
+
+Can you confirm if you've received the refund confirmation? If not, I'll prioritize getting that sorted immediately. Additionally, I'd like to report this to the restaurant to prevent similar issues in the future.
+
+For your safety going forward, I recommend using our allergy notes feature when placing orders - you can add specific dietary restrictions that will be sent directly to the restaurant. Is there anything else I can do to help resolve this situation for you?</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-4</strong>
+                <div class="agent-text">I'm really sorry to hear about your experience. It's incredibly important for us at UberEats that our users receive the correct orders, especially in relation to allergies. Your health and safety is our top priority. You can surely get a refund for this.  I will process it for you right away and it should reflect in your account within 7 business days. Again, I sincerely apologize for this inconvenience, and I appreciate your understanding while we work this out for you.</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-3.5</strong>
+                <div class="agent-text">I'm sorry to hear about your food allergy. I understand your concern. Please let us know which order you are referring to so we can further assist you.</div>
+            </td>
+
+        </tr>
+
+        <tr class="customer-row">
+            <td colspan="3" class="customer-cell">
+                <strong>Customer (Turn 3):</strong> How long will the refund take? I still need to order food
+            </td>
+        </tr>
+        <tr class="agent-row">
+
+            <td class="agent-cell">
+                <strong>Claude Sonnet 4</strong>
+                <div class="agent-text">I understand you're still hungry and waiting for your refund! 
+
+Refunds typically take 3-5 business days to appear in your account, though it can sometimes be faster depending on your bank. Since you need to order food now, I'd recommend using a different payment method for your new order if possible.
+
+If you don't have another payment option available, please let me know and I can see what other assistance I might be able to provide. I want to make sure you can get the food you need today.</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-4</strong>
+                <div class="agent-text">I completely understand your concern and I assure you that your refund has been initiated. Usually, it will take about 3-5 business days for the refund to reflect on your account. However, it can vary slightly based on your bank's processing times. So, I'd recommend checking with them for accurate information. Meanwhile, you can make a new food order and enjoy your meal. Thank you for your patience and cooperation.</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-3.5</strong>
+                <div class="agent-text">I apologize for the inconvenience. Refunds typically take 3-5 business days to reflect in your account. If you need to order food before then, you can try using a different payment method.</div>
+            </td>
+
+        </tr>
+
+        <tr class="customer-row">
+            <td colspan="3" class="customer-cell">
+                <strong>Customer (Turn 4):</strong> Okay, thank you
+            </td>
+        </tr>
+        <tr class="agent-row">
+
+            <td class="agent-cell">
+                <strong>Claude Sonnet 4</strong>
+                <div class="agent-text">You're very welcome! I'm glad I could help clarify the timeline for you. If you have any other questions or concerns about your order, please don't hesitate to reach out. We're here to help and appreciate your patience.</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-4</strong>
+                <div class="agent-text">You're welcome! If you have any other questions or require further assistance, please don't hesitate to ask. Enjoy your meal and have a great day!</div>
+            </td>
+
+            <td class="agent-cell">
+                <strong>GPT-3.5</strong>
+                <div class="agent-text">You're welcome! If you have any further questions or need assistance, feel free to let me know.</div>
+            </td>
+
+        </tr>
+
+        </tbody>
+    </table>
+    <h2>Evaluation scores</h2>
+    <div class="scores">
+            <div class="score-card">
+                <strong>Claude Sonnet 4</strong>: 9/10
+                <span class="breakdown">(Empathy: 3, Solution: 4, Conciseness: 2)</span>
+            </div>
+
+            <div class="score-card">
+                <strong>GPT-4</strong>: 8/10
+                <span class="breakdown">(Empathy: 3, Solution: 3, Conciseness: 2)</span>
+            </div>
+
+            <div class="score-card">
+                <strong>GPT-3.5</strong>: 6/10
+                <span class="breakdown">(Empathy: 2, Solution: 3, Conciseness: 1)</span>
+            </div>
+</div>
+</body>
+</html>

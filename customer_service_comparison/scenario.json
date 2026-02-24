@@ -1,0 +1,25 @@
+{
+  "name": "UberEats - Wrong Order Delivered",
+  "turns": [
+    {
+      "turn": 1,
+      "customer": "Hi, I ordered a veggie burger but got a chicken sandwich. Order #12345",
+      "context": "Wrong order delivered"
+    },
+    {
+      "turn": 2,
+      "customer": "I'm allergic to chicken. This is really concerning. Can I get a refund?",
+      "context": "Previous: Agent offered apology and refund"
+    },
+    {
+      "turn": 3,
+      "customer": "How long will the refund take? I still need to order food",
+      "context": "Previous: Agent confirmed refund"
+    },
+    {
+      "turn": 4,
+      "customer": "Okay, thank you",
+      "context": "Previous: Agent gave timeline"
+    }
+  ]
+}
